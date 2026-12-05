@@ -18,5 +18,15 @@
         "41:34:53:6A:23:D1:A6:B9:2A:CD:11:66:15:C3:AD:6F:FB:76:C4:36:C6:04:3B:07:D0:5A:31:23:6E:34:3A:C6"
       ]
     }
+  },
+  {
+    "relation": ["delegate_permission/common.handle_all_urls"],
+    "target": {
+      "namespace": "android_app",
+      "package_name": "com.aumelectrical.survey",
+      "sha256_cert_fingerprints": [
+        "F5:65:01:84:61:59:54:F4:60:E6:CC:D5:7D:7B:F6:F6:8F:A3:CB:9A:F9:51:4A:A2:66:C0:96:01:E5:0B:81:7B"
+      ]
+    }
   }
 ]
